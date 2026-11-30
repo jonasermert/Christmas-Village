@@ -1,4 +1,4 @@
-import 'package:christmasvillage/app.dart';
+import 'package:christmasvillage/app/app.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
